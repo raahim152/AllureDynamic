@@ -74,9 +74,9 @@ export default function AboutPage() {
           </div>
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-            <LeaderCard name="Zain Chaudhry" role="Founder & CEO" emoji="👔" />
-            <LeaderCard name="Sarah Ahmed" role="Operations Director" emoji="🛠️" />
-            <LeaderCard name="Michael Roberts" role="Business Development" emoji="📈" />
+            <LeaderCard name="Asad Aijaz" role="Founder & CEO" emoji="👔" />
+            <LeaderCard name="Daniyal" role="Operations Director" emoji="🛠️" />
+            <LeaderCard name="Haider Zaidi" role="Business Development" emoji="📈" />
           </div>
 
           <div className="text-center mt-12">
